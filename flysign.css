@@ -1,0 +1,71 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.main-container{
+    background-color: #003b95;
+    height: 100vh;
+    width: 100%;
+    padding-top: 10%;
+    padding-left: 37%;
+}
+.sign-card{
+    background-color: white;
+    width: 600px;
+    height: 600px;
+    border-radius: 5px; 
+}
+.frm-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   gap: 30px;
+   padding-top: 50px;
+}
+h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+.input-email{
+    height: 50px;
+    width: 480px;
+    font-size: 1.5rem;
+    padding-left: 10px;
+    border-radius: 5px;
+    outline: none;
+}
+.input-pass{
+    height: 50px;
+    width: 480px;
+    font-size: 1.5rem;
+    padding-left: 10px;
+    border-radius: 5px;
+    outline: none;
+}
+.sign-btn{
+    margin-top: 15px;
+    padding: 15px 150px;
+    border-radius: 5px;
+    background-color:#003b95;
+    color: aliceblue;
+    font-size: 1.8rem;
+    border: none;
+}
+.an-account{
+    font-size: 1.5rem;
+}
+.an-account a{
+    text-decoration: none;
+    color: #003b95;
+}
+.sign-btn:hover{
+    color: rgba(240, 248, 255, 0.752);
+    background-color: #003b95;
+}
+
+.an-account a:hover{
+    text-decoration: underline;
+    color: black;
+}
