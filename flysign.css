@@ -69,3 +69,92 @@ h1{
     text-decoration: underline;
     color: black;
 }
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* Tablet Devices */
+@media screen and (max-width: 1024px){
+
+    .main-container{
+        padding-left: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 5%;
+    }
+
+    .sign-card{
+        width: 90%;
+        max-width: 600px;
+    }
+
+}
+
+/* Mobile Devices */
+@media screen and (max-width: 768px){
+
+    .main-container{
+        padding: 20px;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .sign-card{
+        width: 100%;
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .frm-card{
+        padding: 30px 20px;
+        gap: 20px;
+    }
+
+    h1{
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .input-email,
+    .input-pass{
+        width: 100%;
+        font-size: 1.1rem;
+    }
+
+    .sign-btn{
+        width: 100%;
+        padding: 15px;
+        font-size: 1.3rem;
+    }
+
+    .an-account{
+        text-align: center;
+        font-size: 1.1rem;
+    }
+
+}
+
+/* Small Mobile Devices */
+@media screen and (max-width: 480px){
+
+    h1{
+        font-size: 1.7rem;
+    }
+
+    .input-email,
+    .input-pass{
+        height: 45px;
+        font-size: 1rem;
+    }
+
+    .sign-btn{
+        font-size: 1.1rem;
+        padding: 12px;
+    }
+
+    .frm-card{
+        gap: 15px;
+    }
+
+}
